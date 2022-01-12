@@ -25,7 +25,7 @@ Develop a Classic RPG on said design.
 Add free movement
 Multiplayer?
 “Combat” matrix
-Image displayed when character is on tile
+The image displayed when a character is on tile
 
 # DETAILED SCHEMA
  Map
@@ -67,6 +67,10 @@ Tiles: Tiles will hold effects within them, and they can affect themselves or ad
     * fUse (attack) 
   * Armor
     * protection
+  * Tile
+    * GrassLand
+    * Mountain
+    * Water 
 
 `Player`: Self-explanatory. This class will extend Entities.
 `NPC`: Interactable entity by the player.
